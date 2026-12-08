@@ -1,0 +1,10 @@
+PHOTO FOLDER
+Appears on: About Us — founder portraits, and the homepage 'Woman Owned & Operated' banner
+
+Upload photographs here with EXACTLY these names:
+  founder1.jpg (first founder)  ·  founder2.jpg (second founder)  ·  founders-banner.jpg (wide photo behind the homepage banner)
+
+Rules: all lowercase, no spaces, number from 1 upwards with no gaps, .jpg is best (.jpeg .png .webp also work).
+To replace a photo, upload a new file with the same name.
+No code editing is needed. Full guide: README.md in the main folder.
+This note file may stay; it only keeps the folder in GitHub.

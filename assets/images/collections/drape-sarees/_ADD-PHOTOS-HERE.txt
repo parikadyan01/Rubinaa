@@ -1,0 +1,10 @@
+PHOTO FOLDER
+Appears on: Collection — Drape Sarees
+
+Upload photographs here with EXACTLY these names:
+  saree1.jpg, saree2.jpg … (up to 24)
+
+Rules: all lowercase, no spaces, number from 1 upwards with no gaps, .jpg is best (.jpeg .png .webp also work).
+To replace a photo, upload a new file with the same name.
+No code editing is needed. Full guide: README.md in the main folder.
+This note file may stay; it only keeps the folder in GitHub.
